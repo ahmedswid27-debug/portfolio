@@ -8,8 +8,8 @@ export const profile = {
   fullName: "أحمد محمود سويد",
   fullNameEn: "Ahmed Mahmoud Swid",
   initials: "أ.س",
-  title: "خبير Power BI · محلل بيانات وأعمال · لوحات المعلومات · أتمتة التقارير",
-  titleShort: "خبير Power BI ومحلل بيانات وأعمال",
+  title: "محلل بيانات وذكاء أعمال · Power BI · لوحات المعلومات · أتمتة التقارير",
+  titleShort: "محلل بيانات وذكاء أعمال (Power BI)",
   tagline:
     "أبني لوحات Power BI ومنصات تشغيلية تقرؤها الإدارة كل صباح، من تنظيف البيانات الخام حتى القرار.",
   location: "الرياض، المملكة العربية السعودية",
