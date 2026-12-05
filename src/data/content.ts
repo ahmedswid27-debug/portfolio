@@ -69,9 +69,9 @@ const AR_UI: UI = {
     trainingPage: "ورش العمل والمحاور",
   },
   hero: {
-    badge: "خبير Power BI ومحلل بيانات وأعمال", iAm: "",
+    badge: "محلل بيانات وذكاء أعمال · Power BI", iAm: "",
     ctaWork: "نماذج للأعمال", ctaContact: "تواصل معي", ctaCv: "السيرة الذاتية ⤓",
-    cardTop: "خبير Power BI", cardSub: "CAPM® · محلل أعمال وبيانات",
+    cardTop: "متخصص Power BI", cardSub: "CAPM® · محلل أعمال وبيانات",
   },
   sec: {
     about: "الملخص المهني", experience: "الخبرة العملية", skills: "المهارات",

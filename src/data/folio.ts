@@ -82,7 +82,7 @@ const AR: Folio = {
   cv: { label: "السيرة الذاتية", href: "/cv/Ahmed-Mahmoud-Swid-CV-ar.pdf" },
   linkedin: LINKEDIN,
   hero: {
-    badge: "خبير Power BI",
+    badge: "متخصص Power BI",
     name: "أحمد محمود سويد",
     lead: "محلل بيانات وأعمال في مشاريع أمانة منطقة الرياض. تحليل البيانات والأتمتة والتصميم.",
   },

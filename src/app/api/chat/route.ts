@@ -54,7 +54,7 @@ function localAnswer(question: string, lang: Lang): string {
   if (has("power bi", "داشبورد", "لوحة", "dashboard", "تحليل", "analy", "بيانات", "data"))
     return en
       ? `Ahmed is a Power BI expert. His boards run real operations at Riyadh Municipality — lighting risk analysis, complaint analytics, earned-value project performance, and executive KPI dashboards. See the Data Analytics section.`
-      : `أحمد خبير في Power BI، ولوحاته تشغل عملا حقيقيا في أمانة الرياض: تحليل مخاطر شبكة الإنارة، وتحليل البلاغات، وأداء المشاريع بالقيمة المكتسبة، ولوحات المؤشرات التنفيذية. اطلع على قسم "تحليل البيانات".`;
+      : `أحمد متخصص في Power BI، ولوحاته تشغل عملا حقيقيا في أمانة الرياض: تحليل مخاطر شبكة الإنارة، وتحليل البلاغات، وأداء المشاريع بالقيمة المكتسبة، ولوحات المؤشرات التنفيذية. اطلع على قسم "تحليل البيانات".`;
   if (has("تدريب", "كورس", "دورة", "train", "course", "workshop"))
     return en
       ? `Ahmed has delivered Power BI workshops for 150+ employees, including "Business Analysis with Power BI". See the Training section for photos.`
@@ -66,10 +66,10 @@ function localAnswer(question: string, lang: Lang): string {
   if (has("خبرة", "experience", "سنوات", "years", "من هو", "who", "توظيف", "وظيفة", "hire", "hiring"))
     return en
       ? `Ahmed is a Business & Data Analyst at Al-Shathri Company on Riyadh Municipality projects — 9 years of professional experience, 4+ of them in data, a CAPM holder and a Power BI expert. He has built and operates a platform running multi-million-riyal contracts, risk-classified a city-scale lighting network, and delivered workshops for 150+ employees. Reach him at ${c.profile.email}.`
-      : `أحمد محلل أعمال وبيانات في شركة الشثري ضمن مشاريع أمانة منطقة الرياض — 9 سنوات خبرة مهنية، منها أكثر من 4 في البيانات، حاصل على CAPM، وخبير في Power BI. بنى ويشغل منصة تدير عقودا بملايين الريالات، وصنف مخاطر شبكة إنارة على مستوى المدينة، ونفذ ورشا لأكثر من 150 موظفا. تواصل معه عبر ${c.profile.email}.`;
+      : `أحمد محلل أعمال وبيانات في شركة الشثري ضمن مشاريع أمانة منطقة الرياض — 9 سنوات خبرة مهنية، منها أكثر من 4 في البيانات، حاصل على CAPM، ومتخصص في Power BI. بنى ويشغل منصة تدير عقودا بملايين الريالات، وصنف مخاطر شبكة إنارة على مستوى المدينة، ونفذ ورشا لأكثر من 150 موظفا. تواصل معه عبر ${c.profile.email}.`;
   return en
     ? `Ahmed is a Business & Data Analyst and Power BI expert. Ask me about his analytics, automation, design, or training work — or reach him at ${c.profile.email}.`
-    : `أحمد محلل أعمال وبيانات وخبير في Power BI. اسألني عن أعماله في التحليل أو الأتمتة أو التصميم أو التدريب، أو تواصل معه عبر ${c.profile.email}.`;
+    : `أحمد محلل أعمال وبيانات ومتخصص في Power BI. اسألني عن أعماله في التحليل أو الأتمتة أو التصميم أو التدريب، أو تواصل معه عبر ${c.profile.email}.`;
 }
 
 type Msg = { role: "user" | "assistant"; content: string };
